@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function PolicyPage() {
   return (
-    <LegalPage title="Privacy Policy" effectiveDate="November 22, 2026">
+    <LegalPage title="Privacy Policy" effectiveDate="November 29, 2026">
       <PolicyContent />
     </LegalPage>
   );
